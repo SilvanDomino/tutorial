@@ -1,4 +1,4 @@
-# Project Structuur
+# Projectstructuur
 
 Dit project maakt gebruik van een losse frontend en backend. Deze kunnen op verschillende servers/aparaten draaien. Het voordeel hiervan is dat je de backend kan gebruiken in meerdere projecten. (Gaan we ook doen).
 

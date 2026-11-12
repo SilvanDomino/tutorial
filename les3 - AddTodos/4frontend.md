@@ -1,4 +1,4 @@
-# Stap 3: Frontend integratie
+# Frontend
 
 Nu gaan we JavaScript en HTML code schrijven om de frontend te verbinden met de `addTodo.php` route van de API.
 

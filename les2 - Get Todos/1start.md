@@ -1,4 +1,4 @@
-# Les 2: Get Todos’s
+# Introductie
 De eerste les staat in het teken van het ophalen van de Todo’s.
 
 We gaan er vanuit dat de todo table er als volgt uitziet:

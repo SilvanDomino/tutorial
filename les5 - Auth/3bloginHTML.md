@@ -1,4 +1,4 @@
-# Login pt 2
+# Inloggen: frontend
 Eigenlijk het zelfde als `register.html` alleen dan een andere (php) route.
 
 1. Je vult een wachtwoord in. Je vult een gebruikersnaam in, 

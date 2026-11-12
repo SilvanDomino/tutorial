@@ -1,4 +1,4 @@
-# Stap 1: PHP Route bouwen
+# API route
 
 Nu gaan we de backend klaar maken: een `editTodo.php` endpoint dat todos aanpast in de database. Hierbij maken heel veel gebruik van knip en plak werk van de vorige les.
 
@@ -32,16 +32,10 @@ In plaats van de POST methode gebruiken we de PATCH methode.
 Lees de JSON code uit. (Zie vorige les).
 Check ipv de *text* de **id**. Die gaan we gebruiken.
 
-### 3. Database UPDATE met Prepared Statement
+### 3. Database UPDATE
 De SQL statement is in principe:
 ```php
-$stmt = $mysqli->prepare("UPDATE todos SET status=? WHERE id = ?");
-```
-
-We passen alleen maar de status aan van een todo. Welke todo we aanpassen selecteren we op basis van de **id**.
-
-```php
-$stmt->bind_param("si", $status, $id);
+$mysqli->query("UPDATE todos SET status = '".$status."' WHERE id = ".$id);
 ```
 
 **Volgende stap**: [Stap 2 - Testen in Postman/Insomnia](./3apitest.md)

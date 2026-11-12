@@ -1,4 +1,4 @@
-# Les 3: Todo toevoegen
+# Introductie
 
 In deze les gaan we todos **toevoegen** aan onze database. We volgen dezelfde aanpak als in Les 2:
 1. **Backend**: PHP route bouwen voor het opslaan van todos

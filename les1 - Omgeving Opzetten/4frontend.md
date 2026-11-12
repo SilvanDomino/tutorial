@@ -1,4 +1,4 @@
-# Frontend map aanmaken
+# Frontend
 
 Het doel van dit hoofdstuk is
 * Het maken van een frontend project via vite

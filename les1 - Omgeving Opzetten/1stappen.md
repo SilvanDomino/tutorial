@@ -1,4 +1,4 @@
-# Start van de Todo opdracht
+# Introductie
 Welkom bij het begin van de Todo opdracht. De komende weken gaan we aan de slag met een fullstack applicatie bouwen. 
 De applicatie bestaat uit twee onderdelen;
 * De backend die draait via docker bestaat uit een database en PHP. 

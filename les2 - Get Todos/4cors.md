@@ -1,4 +1,4 @@
-# Cross Origin Resource Sharing
+# CORS
 Cors is de vijand van veel front en backend developers. CORS bepaald namelijk of resources gedeelt worden en met welke websites.
 
 CORS is een beveiligingsmechanisme dat is ingebouwd in moderne webbrowsers. Het bepaalt of webpagina's die afkomstig zijn van één domein (de origin of oorsprong) toegang mogen vragen tot bronnen (zoals data of API's) van een ander domein.

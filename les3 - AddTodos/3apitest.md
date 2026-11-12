@@ -1,4 +1,4 @@
-# Stap 2: API testen in Insomnia
+# API testen
 
 Voordat we de frontend verbinden, testen we de `addTodo.php` API direct om er zeker van te zijn dat het werkt.
 

@@ -50,6 +50,7 @@ for (const lesson of lessons) {
       src,
       md,
       out: `${lesson.slug}/${slugify(base)}.html`,
+      letter: String.fromCharCode(65 + lesson.files.indexOf(file)),
       title: firstHeading(md) || base,
     };
     pages.push(page);
@@ -144,10 +145,10 @@ function sidebar(current) {
       const links = l.pages
         .map((p) => {
           const active = p === current ? ' class="active" aria-current="page"' : "";
-          return `<li><a href="${relLink(current?.out ?? "index.html", p.out)}"${active} data-page="${p.out}">${escapeHtml(p.title)}</a></li>`;
+          return `<li><a href="${relLink(current?.out ?? "index.html", p.out)}"${active} data-page="${p.out}"><span class="page-letter">${p.letter}</span><span class="page-title">${escapeHtml(p.title)}</span></a></li>`;
         })
         .join("");
-      return `<details class="nav-lesson"${open}><summary><span class="les-num">${l.num}</span>${escapeHtml(l.name)}</summary><ol>${links}</ol></details>`;
+      return `<details class="nav-lesson" data-color="${((l.num - 1) % 5) + 1}"${open}><summary><span class="les-num">${l.num}</span>${escapeHtml(l.name)}</summary><ol>${links}</ol></details>`;
     })
     .join("");
   return `<aside class="sidebar" id="sidebar">
@@ -200,7 +201,7 @@ function pageBody(page, html) {
   const next = pages[i + 1];
   const navCard = (p, dir) =>
     p
-      ? `<a class="pager-card ${dir}" href="${relLink(page.out, p.out)}"><small>${dir === "prev" ? "← Vorige" : "Volgende →"} · Les ${p.lesson.num}</small><span>${escapeHtml(p.title)}</span></a>`
+      ? `<a class="pager-card ${dir}" href="${relLink(page.out, p.out)}"><small>${dir === "prev" ? "← Vorige" : "Volgende →"} · Les ${p.lesson.num}${p.letter}</small><span>${escapeHtml(p.title)}</span></a>`
       : `<span></span>`;
   const step = page.lesson.pages.indexOf(page) + 1;
   return `<article class="content">

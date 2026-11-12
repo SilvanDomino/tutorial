@@ -1,8 +1,8 @@
-## Tables
+# Database tabellen
 Maak 2 tables aan in de Todo database.
 
 * `users`     
-    In deze table komen alle gebruikers met (gehasht) wachtwoord. 
+    In deze table komen alle gebruikers met wachtwoord. 
     * **id**        *(int)*
     * **username**  *(varchar(32))*
     * **password**  *(varchar(255))*

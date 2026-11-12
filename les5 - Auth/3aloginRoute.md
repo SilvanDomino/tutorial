@@ -1,4 +1,4 @@
-# Log in pt1
+# Inloggen: API route
 Om in te kunnen loggen moeten we drie stukken schrijven.
 
 * De registratie route (register.php)
@@ -28,21 +28,16 @@ De eerste stappen zijn hetzelfde bij inloggen als bij registreren.
 Deze keer gaan we gebruik maken van een **SELECT** SQL statement om gegevens op te halen uit de database.
 
 ```php
-$sql = "SELECT id, password FROM users WHERE username = ?";
-$stmt = $mysqli->prepare($sql);
-$stmt->bind_param("s", $username);
-
-$stmt->execute();
-$result = $stmt->get_result();
+$sql = "SELECT id, password FROM users WHERE username = '".$username."'";
+$result = $mysqli->query($sql);
 $user = $result->fetch_assoc();
-$stmt->close();
 ```
 
 ### Wachtwoord
-We hebben nu de gebruiker opgehaald, en kunnen nu kijken of het wachtwoord klopt. Met `$user` kunnen we kijken of zo een gebruiker bestaat. Met `password_verify($plain_pw, $user['password'])` controlleren we ook of het wachtwoord klopt. 
+We hebben nu de gebruiker opgehaald, en kunnen nu kijken of het wachtwoord klopt. Met `$user` kunnen we kijken of zo een gebruiker bestaat. Met `$user['password'] === $plain_pw` controlleren we ook of het wachtwoord klopt. 
 
 ```php
-if($user && password_verify($plain_pw, $user['password'])){
+if($user && $user['password'] === $plain_pw){
     //===> HIER KOMT DE VOLGENDE STAP <=== 
 } else{
     echo "username or password incorrect";
@@ -71,18 +66,14 @@ Deze token willen we opslaan in de database. We willen opslaan:
 $user_id = $user["id"]; // het id van de ingelogde gebruiker (uit de SELECT hierboven)
 
 //thanks gemini for the SQL query
-$sql_token = "INSERT INTO auth_tokens (user_id, token, expires_at) VALUES (?, ?, ?)";
-$stmt_token = $mysqli->prepare($sql_token);
-$stmt_token->bind_param("iss", $user_id, $token, $expires_at);
-if ($stmt_token->execute()) {
-    $stmt_token->close();
+$sql_token = "INSERT INTO auth_tokens (user_id, token, expires_at) VALUES (".$user_id.", '".$token."', '".$expires_at."')";
+if ($mysqli->query($sql_token)) {
     header("Content-Type: application/json; charset=UTF-8");
 
     //Dit is deel 4 het terugsturen van de token
     echo json_encode(["message" => "Login successful", "token" => $token]);
     //Einde deel 4
 } else {
-    $stmt_token->close();
     header("Content-Type: application/json; charset=UTF-8");
     echo json_encode(["error" => "Could not issue authentication token."]);
 }

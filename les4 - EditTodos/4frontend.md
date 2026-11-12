@@ -1,4 +1,4 @@
-# Stap 3: Frontend integratie
+# Frontend
 
 Nu gaan we JavaScript code schrijven om de frontend te verbinden met de `editTodo.php` API.
 De bedoeling is dat je Todo afgevinkt wordt als we er op klikken.

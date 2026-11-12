@@ -1,4 +1,4 @@
-# Hello world (PHP)
+# Hello world
 Dit hoofdstuk staat in het teken van zorgen dat de PHP werkt.
 * We gaan eerst kijken of onze PHP draait zoals het zou moeten draaien
 * Daarna gaan we kijken of onze API route werkt.

@@ -18,8 +18,6 @@ Vorige stap hebben we al de **Authentication** gedaan. Alles wordt eigenlijk al 
 
 Als je de SQL aanpast naar `"SELECT * FROM todos WHERE user_id = ".$authenticated_user_id` ben je al klaar.
 
-Aantekening: Dit kan veel beter als je de SQL statement prepared. Maar Silvan is niet zo goed in PHP en SQL.
-
 ### addTodo.php
 Gebruik `check_auth.php` om de `user_id` op te halen. Voeg de *user_id* toe aan de SQL query. 
 

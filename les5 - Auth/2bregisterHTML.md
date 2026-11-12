@@ -1,4 +1,4 @@
-# Registratie pt2
+# Registreren: frontend
 Om te kunnen registreren moeten we twee stukken schrijven.
 
 * De registratie route (register.php)

@@ -1,4 +1,4 @@
-# API
+# API route
 Deze stap gaan we onze PHP code schrijven. 
 Aan het einde van dit hoofdstuk kunnen we naar [http://localhost:8080/api/todos.php](http://localhost:8080/api/todos.php) gaan en dan komt ongeveer het volgende er uit:
 

@@ -1,4 +1,4 @@
-# Stap 1: PHP Route bouwen
+# API route
 
 Nu gaan we de backend klaar maken: een `addTodo.php` endpoint dat todos opslaat in de database.
 
@@ -108,29 +108,25 @@ $text = $data['text'];
 De frontend stuurt dit: `{ "text": "Boodschappen doen" }`  
 We lezen dit uit met `json_decode()` en controleren of het niet leeg is.
 
-### 3. Database INSERT met Prepared Statement
+### 3. Database INSERT
 
 ```php
-$stmt = $mysqli->prepare("INSERT INTO todos (text, status) VALUES (?, ?)");
-
 $status = "todo";
-$stmt->bind_param("ss", $text, $status);
 
-if ($stmt->execute()) {
+if ($mysqli->query("INSERT INTO todos (text, status) VALUES ('".$text."', '".$status."')")) {
     echo "Success!";
 } else {
     echo "Failure!";
 }
 
-$stmt->close();
 $mysqli->close();
 ?>
 ```
 
 Dit doet:
-- `?` placeholders gebruiken (SQL injection veilig)
-- `bind_param("ss", ...)` - beide parameters zijn strings
-- De query uitvoeren
+- Een nieuwe todo krijgt altijd de status `todo`
+- De `text` en `status` worden in de SQL query geplakt. Let op de enkele aanhalingstekens `'...'` om de waarden: dat is nodig omdat het strings zijn
+- De query uitvoeren met `$mysqli->query()`
 - Bevestiging teruggeven
 
 ---
