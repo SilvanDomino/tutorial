@@ -108,25 +108,22 @@ $text = $data['text'];
 De frontend stuurt dit: `{ "text": "Boodschappen doen" }`  
 We lezen dit uit met `json_decode()` en controleren of het niet leeg is.
 
-### 3. Database INSERT
+### 3. Database INSERT met Prepared Statement
 
 ```php
-$status = "todo";
-
-if ($mysqli->query("INSERT INTO todos (text, status) VALUES ('".$text."', '".$status."')")) {
+if ($mysqli->query("INSERT INTO todos (text, status) VALUES (".$text.", ".$status.")")) {
     echo "Success!";
 } else {
     echo "Failure!";
 }
 
+$stmt->close();
 $mysqli->close();
 ?>
 ```
 
 Dit doet:
-- Een nieuwe todo krijgt altijd de status `todo`
-- De `text` en `status` worden in de SQL query geplakt. Let op de enkele aanhalingstekens `'...'` om de waarden: dat is nodig omdat het strings zijn
-- De query uitvoeren met `$mysqli->query()`
+- De query uitvoeren
 - Bevestiging teruggeven
 
 ---
