@@ -12,4 +12,4 @@ Onze backend krijgt op dit moment een verzoek van een website genaamd ??? en nee
 header("Access-Control-Allow-Origin: http://localhost:5173");
 header("Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS");
 ```
-Zet de volgende regels code boven in de **gettodos.php**
+Zet de volgende regels code boven in de **todos.php**

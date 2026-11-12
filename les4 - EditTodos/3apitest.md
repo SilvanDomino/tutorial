@@ -13,7 +13,7 @@ Nu gaan we de **edit todo** route testen. Hiervoor moeten we een paar stappen me
 ### 2. URL en method instellen
 
 ```
-POST http://localhost:8080/api/editTodo.php
+PATCH http://localhost:8080/api/editTodo.php
 ```
 
 Zorg dat:
@@ -54,9 +54,9 @@ Klik op de **Send** knop.
 Nu controleren we dat de todo echt in de database staat:
 
 1. Open je browser op `localhost:8081`
-2. Log in (standaard: root / root)
+2. Log in (standaard: root / rootpassword)
 3. Kies database `todo_app` → tabel `todos`
 4. Je zou de todo aangepast moeten zien!
 
 
-**Volgende stap**: [Stap 3 - Frontend integratie](./3frontend.md)
+**Volgende stap**: [Stap 3 - Frontend integratie](./4frontend.md)

@@ -1,4 +1,4 @@
-# Authorization
+# Les 5: Authorization
 Bij de Authorization stap willen we een heleboel doen. Het einddoel is uiteindelijk dat we kunnen *registreren* en *inloggen*. Iedere user heeft dan een **eigen lijst** van Todo's. 
 
 Om dit voor elkaar te krijgen moeten we veel grote stappen zetten.

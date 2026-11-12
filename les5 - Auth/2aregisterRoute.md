@@ -49,7 +49,7 @@ We willen natuurlijk geen ongehashde wachtwoorden in de database hebben. Dat is 
 We voegen de username en wachtwoord toe aan de database. 
 
 ```php
-$stmt = $db->prepare("INSERT INTO users (username, password) VALUES (?, ?)");
+$stmt = $mysqli->prepare("INSERT INTO users (username, password) VALUES (?, ?)");
 $stmt->bind_param("ss", $username, $hashed_pw);
 if ($stmt->execute()) {
     echo json_encode(["message" => "Registration successful"]);
@@ -57,7 +57,7 @@ if ($stmt->execute()) {
     echo json_encode(["message" => "Registration failed"]);
 }
 $stmt->close();
-$db->close();
+$mysqli->close();
 ```
 Hier gebruiken we een prepared statement, want we willen geen *Bobby Tables* in onze database krijgen. 
 ![](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)

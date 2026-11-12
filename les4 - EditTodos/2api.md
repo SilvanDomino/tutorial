@@ -44,4 +44,4 @@ We passen alleen maar de status aan van een todo. Welke todo we aanpassen select
 $stmt->bind_param("si", $status, $id);
 ```
 
-**Volgende stap**: [Stap 2 - Testen in Postman/Insomnia](./3apitesten.md)
+**Volgende stap**: [Stap 2 - Testen in Postman/Insomnia](./3apitest.md)

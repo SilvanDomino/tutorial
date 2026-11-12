@@ -13,7 +13,7 @@ Maak het bestand `connect.php` aan met de volgende inhoud:
 ```php
 <?php
 // MySQL verbinding
-$mysqli = new mysqli("db", "root", "root", "todo_app");
+$mysqli = new mysqli("db", "root", "rootpassword", "todo_app");
 
 // Check voor verbindingsfouten
 if ($mysqli->connect_error) {
@@ -22,7 +22,7 @@ if ($mysqli->connect_error) {
 ```
 
 Dit bestand:
-- Maakt verbinding met de MySQL server (`host: db`, `user: root`, `password: root`)
+- Maakt verbinding met de MySQL server (`host: db`, `user: root`, `password: rootpassword`)
 - Selecteert de `todo_app` database
 - Checkt voor fouten
 
@@ -35,7 +35,7 @@ Test of de connectie werkt:
 
 ```php
 <?php
-require_once(connect.php');
+require_once('connect.php');
 echo "Verbonden met database!";
 $mysqli->close();
 ?>
@@ -135,4 +135,4 @@ Dit doet:
 
 ---
 
-**Volgende stap**: [Stap 2 - Testen in Postman/Insomnia](./3apitesten.md)
+**Volgende stap**: [Stap 2 - Testen in Postman/Insomnia](./3apitest.md)

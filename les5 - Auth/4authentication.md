@@ -99,7 +99,7 @@ Onze SQL statement betaat uit 3 (opvallende) dingen.
 De volgende stap is het uitvoeren van de SQL statement.
 ```php 
 //We bereiden de SQL statement voor, en voeren deze uit
-$stmt_token = $db->prepare($sql_token_check);
+$stmt_token = $mysqli->prepare($sql_token_check);
 $stmt_token->bind_param("s", $token);
 $stmt_token->execute();
 //We pakken de resultaat van onze SQL query. Hele lelijke syntax

@@ -1,1 +1,4 @@
 /les2
+# Website build
+site/node_modules/
+site/dist/

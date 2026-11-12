@@ -28,8 +28,6 @@ Onze backend bestaat uit 3 images.
 * phpmyadmin
 
 ```yml
-version: '3.8'
-
 services:
   php:
     build: .
@@ -48,17 +46,14 @@ services:
   db:
     image: mysql:8.4
     container_name: mysql_todo_db
-    restart: always
     environment:
       MYSQL_ROOT_PASSWORD: rootpassword
       MYSQL_DATABASE: todo_app
     volumes:
       - mysql_data:/var/lib/mysql
-
   phpmyadmin:
     image: phpmyadmin/phpmyadmin:latest
     container_name: phpmyadmin_todo
-    restart: always
     ports:
       - "8081:80"
     environment:
@@ -73,7 +68,7 @@ volumes:
 ```
 Vergeet de docker file niet:
 ```dockerfile
-FROM php:8.4-apache
+FROM php:8.4.26-apache
 RUN docker-php-ext-install mysqli pdo_mysql && docker-php-ext-enable mysqli
 RUN a2enmod rewrite
 ```

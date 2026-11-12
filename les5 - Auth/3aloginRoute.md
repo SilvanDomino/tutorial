@@ -29,7 +29,7 @@ Deze keer gaan we gebruik maken van een **SELECT** SQL statement om gegevens op 
 
 ```php
 $sql = "SELECT id, password FROM users WHERE username = ?";
-$stmt = $db->prepare($sql);
+$stmt = $mysqli->prepare($sql);
 $stmt->bind_param("s", $username);
 
 $stmt->execute();
@@ -68,8 +68,10 @@ Deze token willen we opslaan in de database. We willen opslaan:
     Welke user gekoppeld is aan de token.
 
 ```php
+$user_id = $user["id"]; // het id van de ingelogde gebruiker (uit de SELECT hierboven)
+
 //thanks gemini for the SQL query
-$sql_token = "INSERT INTO auth_tokens (user_id, token, expires_at) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE token = VALUES(token), expires_at = VALUES(expires_at)";
+$sql_token = "INSERT INTO auth_tokens (user_id, token, expires_at) VALUES (?, ?, ?)";
 $stmt_token = $mysqli->prepare($sql_token);
 $stmt_token->bind_param("iss", $user_id, $token, $expires_at);
 if ($stmt_token->execute()) {

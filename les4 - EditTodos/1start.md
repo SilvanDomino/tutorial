@@ -1,5 +1,5 @@
-# Add Todo
-We kunnen nu Todos ophalen. We kunnen ook Todos toevoegen. De volgende stap is Todos aanpassen
+# Start: Edit Todo
+We kunnen nu Todos ophalen. We kunnen ook Todos toevoegen. De volgende stap is Todos aanpassen (of verwijderen).
 
 ## Stappen
 We doen dezelfde stappen als vorige les. 

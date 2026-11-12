@@ -30,13 +30,13 @@ De constructor is de functie die uitgevoerd wordt zodra er een instantie wordt g
 
 In de *class* zet de volgende code.
 ```js
-constructor(text, root){
+constructor(data, root){
     this.data = data;
     this.root = root;
 }
 ```
 Bij het aanmaken van het object geven we 2 dingen mee:
-* De text van de Todo
+* De data van de Todo (het object uit de API, met o.a. `id`, `text` en `status`)
 * Het html element waarin de Todo komt te staan.
 
 ## TodoList
