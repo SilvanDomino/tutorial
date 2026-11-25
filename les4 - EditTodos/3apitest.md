@@ -58,5 +58,6 @@ Nu controleren we dat de todo echt in de database staat:
 3. Kies database `todo_app` → tabel `todos`
 4. Je zou de todo aangepast moeten zien!
 
+---
 
-**Volgende stap**: [Stap 3 - Frontend integratie](./4frontend.md)
+Als we zeker weten dat de backend werkt, kunnen we gaan beginnen aan de frontend. 

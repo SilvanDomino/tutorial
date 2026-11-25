@@ -108,7 +108,7 @@ $text = $data['text'];
 De frontend stuurt dit: `{ "text": "Boodschappen doen" }`  
 We lezen dit uit met `json_decode()` en controleren of het niet leeg is.
 
-### 3. Database INSERT met Prepared Statement
+### 3. Database INSERT
 
 ```php
 if ($mysqli->query("INSERT INTO todos (text, status) VALUES (".$text.", ".$status.")")) {
@@ -128,4 +128,4 @@ Dit doet:
 
 ---
 
-**Volgende stap**: [Stap 2 - Testen in Postman/Insomnia](./3apitest.md)
+**Volgende stap**: We gaan onze code testen. Deze code kunnen we niet uitproberen/uitvoeren via de browser omdat de Browser alleen GET requests kan doen. We gaan de code testen met een externe tool: Bruno/Insomnia/Postman.

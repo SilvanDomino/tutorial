@@ -3,7 +3,7 @@ Bij de Authorization stap willen we een heleboel doen. Het einddoel is uiteindel
 
 Om dit voor elkaar te krijgen moeten we veel grote stappen zetten.
 
-## Stappen
+## Samenvatting van de stappen
 1) Tables opzetten
     * Users
     * Tokens

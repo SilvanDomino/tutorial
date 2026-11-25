@@ -38,4 +38,5 @@ De SQL statement is in principe:
 $mysqli->query("UPDATE todos SET status = '".$status."' WHERE id = ".$id);
 ```
 
-**Volgende stap**: [Stap 2 - Testen in Postman/Insomnia](./3apitest.md)
+---
+ We gaan onze code testen. Deze code kunnen we niet uitproberen/uitvoeren via de browser omdat de Browser alleen GET requests kan doen. We gaan de code testen met een externe tool: Bruno/Insomnia/Postman.

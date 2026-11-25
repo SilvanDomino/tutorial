@@ -2,7 +2,7 @@
 
 Voordat we de frontend verbinden, testen we de `addTodo.php` API direct om er zeker van te zijn dat het werkt.
 
-Je hebt Insomnia al geïnstalleerd, dus we kunnen direct beginnen!
+Je hebt Bruno al geïnstalleerd, dus we kunnen direct beginnen!
 
 ## Setup: Een GET request maken
 We gaan eerst testen de route waarvan we weten dat deze werkt, de *get todos* route. Deze heb je vorige les gemaakt en geimplementeerd.
@@ -31,7 +31,7 @@ Als het goed is zie je het resultaat van de GET request.
 ## Setup: Een POST request maken
 Nu gaan we de **add todo** route testen. Hiervoor moeten we een paar stappen meer doen dan bij het ophalen van de todos. 
 
-### 1. Insomnia openen
+### 1. Bruno Request
 
 - Klik op **+** → **New Request**
 - Geef het een naam, bijvoorbeeld "Add Todo"
@@ -117,4 +117,4 @@ Dit zou "Geen of incorrecte JSON!" moeten geven (vanwege onze validatie in PHP).
 
 ---
 
-**Volgende stap**: [Stap 3 - Frontend integratie](./4frontend.md)
+Als we zeker weten dat de backend werkt, kunnen we gaan beginnen aan de frontend. 
