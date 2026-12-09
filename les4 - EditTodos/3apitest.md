@@ -5,7 +5,7 @@ Voordat we de frontend verbinden, testen we de `editTodo.php` API direct om er z
 ## Setup: Een PATCH request maken
 Nu gaan we de **edit todo** route testen. Hiervoor moeten we een paar stappen meer doen dan bij het ophalen van de todos. 
 
-### 1. Insomnia openen
+### 1. Postman/Bruno/Insomnia openen
 
 - Klik op **+** → **New Request**
 - Geef het een naam, bijvoorbeeld "Edit Todo"

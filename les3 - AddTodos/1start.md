@@ -2,7 +2,7 @@
 
 In deze les gaan we todos **toevoegen** aan onze database. We volgen dezelfde aanpak als in Les 2:
 1. **Backend**: PHP route bouwen voor het opslaan van todos
-2. **Testen**: De route testen in Postman of Insomnia
+2. **Testen**: De route testen in Postman of Bruno
 3. **Frontend**: JavaScript code schrijven om de form te verbinden met de API
 
 ## Overzicht van de stappen

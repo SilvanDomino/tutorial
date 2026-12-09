@@ -22,7 +22,7 @@ Frontend: Refresh todo list
 ```
 
 ## Bestand
-Maak een bestand naast *todos.php* genaamd `editTodo.php`. In dit bestand gaan we dit hoofdstuk werken.
+Maak een bestand naast *todos.php* en *addTodo.php* genaamd `editTodo.php`. In dit bestand gaan we dit hoofdstuk werken.
 
 ### 1. Headers en Database connectie
 Voeg de headers toe. (Zie vorige les)
@@ -35,7 +35,7 @@ Check ipv de *text* de **id**. Die gaan we gebruiken.
 ### 3. Database UPDATE
 De SQL statement is in principe:
 ```php
-$mysqli->query("UPDATE todos SET status = '".$status."' WHERE id = ".$id);
+$conn->query("UPDATE todos SET status = '".$status."' WHERE id = ".$id);
 ```
 
 ---

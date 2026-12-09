@@ -34,7 +34,7 @@ De student gaat verder met het leren van gebruik maken van de Fetch API.
 * Folder voor frontend
 * Docker compose opzetten
 
-### Stap 2: Todo's ophallen
+### Stap 2: Todo's ophalen
 Een php script (API) schrijven dat:
 * Verbinding maakt met de database.
 * Gebruik maakt van SELECT om alle todo's op te halen.
