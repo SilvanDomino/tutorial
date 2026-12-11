@@ -28,4 +28,5 @@ Ik ga er hierbij vanuit dat je de basis beheerst van SQL en PHP, en de basis ken
     * Gebruik json_encode() om de data om te zetten naar JSON.
     * Zorg dat je een array terugstuurt.
 4. Stuur de juiste header mee    
-    * Voeg bovenhet terugsturen toe:  `header('Content-Type: application/json');`
+    * Voeg toe boven de echo met JSON:  `header('Content-Type: application/json');`
+    * Dit zorgt er voor dat jouw browser weet dat er JSON binnen komt.

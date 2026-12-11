@@ -38,21 +38,18 @@ services:
       - ./php:/var/www/html
     depends_on:
       - db
-    environment:
-      MYSQL_HOST: db
-      MYSQL_USER: root
-      MYSQL_PASSWORD: rootpassword
-      MYSQL_DATABASE: todo_app
   db:
-    image: mysql:8.4
-    container_name: mysql_todo_db
+    image: mariadb:11.4
+    container_name: mariadb_todo
     environment:
       MYSQL_ROOT_PASSWORD: rootpassword
       MYSQL_DATABASE: todo_app
+      MYSQL_USER: todouser
+      MYSQL_PASSWORD: todopass
     volumes:
-      - mysql_data:/var/lib/mysql
+      - mariadb_data:/var/lib/mysql
   phpmyadmin:
-    image: phpmyadmin/phpmyadmin:latest
+    image: phpmyadmin:5.2
     container_name: phpmyadmin_todo
     ports:
       - "8081:80"
@@ -64,11 +61,11 @@ services:
       - db
 
 volumes:
-  mysql_data:
+  mariadb_data:
 ```
 Vergeet de docker file niet:
 ```dockerfile
-FROM php:8.4.26-apache
+FROM php:8.4.24-apache
 RUN docker-php-ext-install mysqli pdo_mysql && docker-php-ext-enable mysqli
 RUN a2enmod rewrite
 ```
